@@ -1,0 +1,401 @@
+lead_id,company_name,contact_name,source,owner_rep_id,first_contact_date
+1,Sai Textiles,Pooja Iyer,Website,1,2026-05-27
+2,Eastern Agro,Rahul Pillai,Referral,2,2026-10-04
+3,Apex Steels,Arjun Pillai,Referral,4,2026-07-18
+4,Sunrise Pharma,Kavya Mehta,Referral,3,2026-08-08
+5,Orbit Pharma,Nikhil Bose,Trade Show,5,2026-04-22
+6,Apex Infra,Kavya Joshi,LinkedIn,1,2026-04-26
+7,Kaveri Textiles,Sanjay Mehta,Website,6,2026-07-26
+8,Eastern Infra,Sanjay Bose,Email Campaign,1,2026-05-22
+9,Ganga Textiles,Arjun Mehta,Cold Call,4,2026-11-02
+10,Vertex Textiles,Ritu Joshi,Cold Call,5,2026-07-08
+11,Ganga Textiles,Imran Iyer,Trade Show,1,2026-09-30
+12,Kaveri Energy,Divya Mehta,Trade Show,2,2026-11-18
+13,Indus Foods,Nikhil Mehta,LinkedIn,5,2026-09-13
+14,Lotus Tech,Lakshmi Yadav,Trade Show,2,2026-08-12
+15,Vertex Foods,Divya Reddy,Website,3,2026-07-26
+16,Vertex Tech,Swathi Pillai,Cold Call,2,2026-05-27
+17,Nova Infra,Swathi Gupta,Email Campaign,2,2026-04-25
+18,Lotus Textiles,Pooja Gupta,Cold Call,3,2026-09-15
+19,Orbit Pharma,Swathi Yadav,Referral,4,2026-09-05
+20,Kaveri Foods,Manoj Pillai,Email Campaign,2,2026-06-28
+21,Sai Textiles,Nikhil Iyer,Email Campaign,2,2026-06-13
+22,Vertex Minerals,Pooja Reddy,Referral,6,2026-07-23
+23,Prime Tech,Arjun Iyer,Trade Show,3,2026-09-08
+24,Deccan Steels,Swathi Pillai,Referral,3,2026-09-17
+25,Ganga Retail,Harsha Mehta,Referral,4,2026-09-10
+26,Nova Textiles,Sanjay Bose,Trade Show,1,2026-06-26
+27,Sunrise Agro,Meera Yadav,Website,3,2026-04-29
+28,Lotus Textiles,Arjun Khan,Email Campaign,3,2026-09-11
+29,Orbit Steels,Ritu Pillai,Cold Call,1,2026-10-02
+30,Prime Logistics,Kavya Patel,Trade Show,6,2026-10-14
+31,Vertex Retail,Imran Mehta,Cold Call,5,2026-09-21
+32,Deccan Tech,Manoj Bose,Website,5,2026-10-06
+33,Sai Minerals,Pooja Khan,LinkedIn,5,2026-08-04
+34,Deccan Textiles,Swathi Reddy,Email Campaign,5,2026-06-16
+35,Kaveri Foods,Imran Reddy,Trade Show,6,2026-05-05
+36,Sunrise Retail,Aditya Iyer,Email Campaign,4,2026-07-23
+37,Deccan Tech,Divya Bose,Website,4,2026-05-08
+38,Apex Textiles,Meera Bose,LinkedIn,5,2026-08-20
+39,Indus Tech,Aditya Gupta,Referral,4,2026-09-06
+40,Sunrise Motors,Sanjay Bose,LinkedIn,4,2026-08-26
+41,Sunrise Infra,Arjun Bose,Email Campaign,4,2026-04-24
+42,Prime Minerals,Lakshmi Mehta,Trade Show,1,2026-11-21
+43,Eastern Infra,Arjun Bose,LinkedIn,3,2026-06-12
+44,Indus Agro,Ritu Khan,Cold Call,6,2026-11-20
+45,Vertex Minerals,Neha Iyer,Website,3,2026-05-15
+46,Lotus Tech,Neha Reddy,Website,6,2026-08-23
+47,Indus Agro,Pooja Reddy,Cold Call,5,2026-09-10
+48,Shree Energy,Neha Patel,LinkedIn,4,2026-09-22
+49,Deccan Infra,Rahul Khan,Trade Show,2,2026-09-09
+50,Orbit Steels,Meera Reddy,Referral,1,2026-10-31
+51,Kaveri Tech,Harsha Joshi,Referral,5,2026-06-23
+52,Blue Ridge Logistics,Neha Iyer,Referral,1,2026-11-09
+53,Nova Motors,Ritu Patel,Referral,5,2026-10-09
+54,Blue Ridge Retail,Harsha Iyer,Email Campaign,2,2026-08-28
+55,Sunrise Agro,Ritu Pillai,LinkedIn,3,2026-06-12
+56,Prime Logistics,Rahul Bose,Email Campaign,3,2026-09-19
+57,Sunrise Steels,Lakshmi Reddy,LinkedIn,4,2026-06-04
+58,Apex Steels,Lakshmi Mehta,LinkedIn,4,2026-07-21
+59,Vertex Agro,Imran Yadav,Cold Call,6,2026-07-29
+60,Vertex Minerals,Divya Mehta,LinkedIn,3,2026-08-06
+61,Eastern Agro,Kavya Mehta,LinkedIn,4,2026-07-21
+62,Sunrise Energy,Manoj Iyer,Website,3,2026-09-14
+63,Prime Retail,Nikhil Patel,Trade Show,2,2026-10-09
+64,Ganga Retail,Lakshmi Bose,Trade Show,6,2026-06-01
+65,Nova Textiles,Sanjay Khan,Trade Show,5,2026-08-17
+66,Eastern Infra,Swathi Reddy,Referral,4,2026-04-15
+67,Apex Pharma,Pooja Gupta,LinkedIn,2,2026-08-26
+68,Blue Ridge Motors,Imran Reddy,Trade Show,1,2026-10-02
+69,Eastern Tech,Rahul Joshi,Cold Call,1,2026-07-21
+70,Orbit Retail,Divya Khan,Trade Show,2,2026-11-16
+71,Deccan Pharma,Swathi Joshi,Website,3,2026-11-01
+72,Sai Pharma,Meera Reddy,Cold Call,2,2026-07-16
+73,Eastern Energy,Kavya Gupta,Website,4,2026-08-31
+74,Eastern Pharma,Manoj Mehta,Email Campaign,5,2026-10-28
+75,Indus Retail,Nikhil Reddy,Cold Call,3,2026-06-08
+76,Indus Foods,Kavya Iyer,Referral,5,2026-09-19
+77,Blue Ridge Energy,Ritu Pillai,Cold Call,1,2026-09-14
+78,Eastern Pharma,Sanjay Pillai,Referral,4,2026-06-11
+79,Sai Logistics,Aditya Patel,Cold Call,5,2026-04-17
+80,Shree Retail,Lakshmi Khan,LinkedIn,5,2026-06-22
+81,Vertex Logistics,Aditya Bose,LinkedIn,3,2026-10-02
+82,Vertex Retail,Lakshmi Bose,Email Campaign,4,2026-07-24
+83,Eastern Foods,Meera Iyer,Trade Show,4,2026-05-21
+84,Lotus Foods,Harsha Pillai,Trade Show,5,2026-05-27
+85,Kaveri Energy,Meera Patel,Email Campaign,2,2026-11-24
+86,Prime Motors,Ritu Pillai,Referral,2,2026-07-12
+87,Blue Ridge Pharma,Sanjay Khan,Website,4,2026-04-17
+88,Ganga Textiles,Divya Pillai,Referral,6,2026-07-05
+89,Blue Ridge Retail,Kavya Khan,Referral,1,2026-05-02
+90,Kaveri Motors,Manoj Joshi,Website,2,2026-10-19
+91,Vertex Foods,Kavya Joshi,Trade Show,6,2026-11-02
+92,Blue Ridge Energy,Ritu Pillai,LinkedIn,5,2026-08-29
+93,Ganga Energy,Ritu Reddy,LinkedIn,1,2026-06-11
+94,Apex Retail,Divya Khan,Referral,1,2026-04-18
+95,Orbit Logistics,Divya Joshi,Referral,2,2026-04-22
+96,Prime Agro,Harsha Patel,Email Campaign,6,2026-07-08
+97,Blue Ridge Infra,Ritu Patel,LinkedIn,2,2026-09-17
+98,Kaveri Minerals,Arjun Patel,Trade Show,6,2026-07-01
+99,Deccan Retail,Pooja Yadav,Cold Call,1,2026-05-25
+100,Kaveri Textiles,Sanjay Gupta,Trade Show,4,2026-11-21
+101,Shree Tech,Divya Reddy,Cold Call,5,2026-06-21
+102,Sunrise Motors,Ritu Bose,LinkedIn,1,2026-06-27
+103,Lotus Logistics,Divya Reddy,Trade Show,6,2026-05-05
+104,Indus Pharma,Rahul Patel,LinkedIn,1,2026-10-18
+105,Apex Steels,Pooja Reddy,Email Campaign,3,2026-11-19
+106,Deccan Motors,Sanjay Joshi,Trade Show,4,2026-06-03
+107,Apex Energy,Pooja Yadav,Trade Show,4,2026-05-17
+108,Lotus Agro,Manoj Mehta,Trade Show,4,2026-09-08
+109,Kaveri Tech,Kavya Pillai,Referral,5,2026-10-12
+110,Deccan Tech,Arjun Reddy,Cold Call,6,2026-04-17
+111,Sai Textiles,Pooja Bose,LinkedIn,1,2026-11-07
+112,Vertex Pharma,Arjun Khan,Referral,6,2026-06-07
+113,Ganga Tech,Kavya Pillai,Referral,2,2026-05-27
+114,Apex Tech,Kavya Mehta,Website,1,2026-07-08
+115,Sunrise Energy,Lakshmi Yadav,LinkedIn,2,2026-05-08
+116,Shree Pharma,Rahul Bose,Trade Show,4,2026-06-27
+117,Eastern Logistics,Meera Khan,Email Campaign,4,2026-07-15
+118,Orbit Agro,Neha Yadav,Email Campaign,2,2026-05-09
+119,Prime Energy,Lakshmi Khan,Trade Show,5,2026-10-20
+120,Lotus Motors,Manoj Bose,Email Campaign,2,2026-05-22
+121,Lotus Textiles,Ritu Khan,LinkedIn,2,2026-08-15
+122,Orbit Infra,Lakshmi Iyer,Cold Call,4,2026-10-12
+123,Shree Textiles,Ritu Reddy,Website,6,2026-11-08
+124,Blue Ridge Infra,Sanjay Reddy,Trade Show,3,2026-10-28
+125,Lotus Motors,Lakshmi Patel,Cold Call,1,2026-04-29
+126,Kaveri Logistics,Rahul Khan,LinkedIn,1,2026-11-28
+127,Kaveri Motors,Arjun Khan,Referral,3,2026-08-24
+128,Indus Logistics,Rahul Mehta,Email Campaign,3,2026-05-29
+129,Shree Retail,Neha Joshi,Cold Call,1,2026-10-01
+130,Eastern Retail,Rahul Mehta,Cold Call,3,2026-11-10
+131,Vertex Minerals,Sanjay Khan,Trade Show,2,2026-08-17
+132,Blue Ridge Energy,Harsha Mehta,Trade Show,3,2026-05-11
+133,Lotus Energy,Divya Patel,Referral,6,2026-09-16
+134,Ganga Steels,Neha Reddy,Cold Call,2,2026-10-30
+135,Indus Pharma,Meera Gupta,LinkedIn,2,2026-11-09
+136,Blue Ridge Textiles,Pooja Pillai,Referral,4,2026-10-28
+137,Shree Foods,Divya Bose,Referral,5,2026-10-07
+138,Deccan Textiles,Manoj Mehta,LinkedIn,6,2026-11-18
+139,Deccan Infra,Harsha Iyer,Trade Show,5,2026-10-12
+140,Sunrise Pharma,Kavya Pillai,Cold Call,6,2026-07-31
+141,Sunrise Agro,Meera Bose,Website,5,2026-10-07
+142,Lotus Agro,Pooja Iyer,Trade Show,4,2026-05-15
+143,Kaveri Steels,Kavya Gupta,Referral,6,2026-10-21
+144,Vertex Textiles,Meera Gupta,Cold Call,6,2026-07-02
+145,Apex Motors,Manoj Iyer,LinkedIn,6,2026-09-26
+146,Nova Energy,Meera Reddy,Cold Call,5,2026-11-17
+147,Nova Textiles,Nikhil Iyer,Cold Call,4,2026-10-19
+148,Blue Ridge Foods,Manoj Bose,LinkedIn,3,2026-04-22
+149,Sai Retail,Meera Patel,Referral,3,2026-09-14
+150,Sai Energy,Manoj Iyer,Referral,2,2026-11-16
+151,Vertex Tech,Manoj Reddy,Trade Show,3,2026-05-06
+152,Lotus Motors,Rahul Bose,Website,5,2026-11-27
+153,Blue Ridge Steels,Neha Bose,Cold Call,6,2026-09-23
+154,Indus Motors,Lakshmi Patel,Trade Show,6,2026-06-03
+155,Ganga Pharma,Pooja Pillai,Email Campaign,5,2026-05-08
+156,Indus Pharma,Arjun Patel,Email Campaign,2,2026-06-11
+157,Sunrise Minerals,Rahul Bose,Trade Show,2,2026-09-13
+158,Indus Pharma,Lakshmi Iyer,Email Campaign,2,2026-06-08
+159,Indus Steels,Rahul Patel,Email Campaign,2,2026-04-14
+160,Eastern Agro,Divya Yadav,Cold Call,3,2026-05-19
+161,Sai Retail,Sanjay Patel,LinkedIn,1,2026-07-15
+162,Indus Textiles,Ritu Mehta,Referral,5,2026-07-28
+163,Deccan Minerals,Rahul Iyer,Email Campaign,1,2026-04-29
+164,Kaveri Steels,Neha Yadav,LinkedIn,4,2026-10-17
+165,Apex Steels,Pooja Bose,LinkedIn,6,2026-06-27
+166,Eastern Textiles,Manoj Joshi,Trade Show,3,2026-11-20
+167,Vertex Pharma,Neha Gupta,LinkedIn,6,2026-06-14
+168,Shree Infra,Ritu Iyer,LinkedIn,6,2026-11-05
+169,Indus Tech,Kavya Yadav,Cold Call,5,2026-08-01
+170,Indus Energy,Pooja Khan,Cold Call,4,2026-06-30
+171,Indus Motors,Sanjay Iyer,Email Campaign,6,2026-09-05
+172,Sai Textiles,Divya Mehta,Cold Call,6,2026-05-16
+173,Orbit Motors,Neha Yadav,Trade Show,6,2026-06-05
+174,Shree Motors,Lakshmi Bose,Referral,3,2026-07-03
+175,Indus Agro,Pooja Gupta,Trade Show,6,2026-06-28
+176,Sunrise Steels,Meera Patel,Website,2,2026-04-25
+177,Shree Motors,Arjun Yadav,Trade Show,1,2026-07-19
+178,Vertex Infra,Pooja Iyer,Trade Show,6,2026-11-25
+179,Apex Foods,Nikhil Mehta,Website,5,2026-07-15
+180,Sai Agro,Arjun Patel,Website,2,2026-11-07
+181,Sai Retail,Meera Iyer,LinkedIn,3,2026-05-18
+182,Ganga Agro,Lakshmi Iyer,Email Campaign,3,2026-08-24
+183,Shree Minerals,Harsha Reddy,LinkedIn,4,2026-04-21
+184,Eastern Infra,Imran Iyer,Email Campaign,5,2026-12-01
+185,Kaveri Infra,Swathi Gupta,Website,4,2026-10-10
+186,Ganga Retail,Ritu Bose,Email Campaign,3,2026-11-11
+187,Blue Ridge Steels,Sanjay Reddy,Website,1,2026-10-05
+188,Blue Ridge Textiles,Ritu Joshi,Cold Call,6,2026-07-20
+189,Blue Ridge Motors,Nikhil Mehta,LinkedIn,5,2026-12-01
+190,Prime Agro,Aditya Joshi,Cold Call,4,2026-07-11
+191,Eastern Agro,Divya Iyer,Trade Show,3,2026-05-11
+192,Ganga Pharma,Arjun Yadav,LinkedIn,1,2026-09-26
+193,Sai Steels,Neha Joshi,Referral,2,2026-11-10
+194,Kaveri Textiles,Imran Joshi,Cold Call,3,2026-10-06
+195,Vertex Motors,Imran Yadav,Trade Show,3,2026-05-18
+196,Prime Pharma,Nikhil Yadav,LinkedIn,2,2026-08-03
+197,Vertex Agro,Rahul Pillai,Cold Call,6,2026-06-16
+198,Nova Retail,Meera Pillai,Trade Show,6,2026-05-18
+199,Blue Ridge Energy,Neha Mehta,Trade Show,4,2026-10-10
+200,Blue Ridge Logistics,Kavya Gupta,LinkedIn,5,2026-11-20
+201,Kaveri Foods,Imran Iyer,Email Campaign,1,2026-08-27
+202,Vertex Pharma,Imran Joshi,Website,3,2026-04-19
+203,Nova Infra,Kavya Gupta,Email Campaign,4,2026-06-25
+204,Indus Pharma,Ritu Pillai,Website,5,2026-09-14
+205,Deccan Retail,Lakshmi Gupta,LinkedIn,6,2026-07-30
+206,Sunrise Steels,Manoj Patel,Trade Show,6,2026-05-28
+207,Vertex Textiles,Harsha Gupta,LinkedIn,6,2026-06-26
+208,Vertex Energy,Divya Mehta,Trade Show,4,2026-08-29
+209,Indus Foods,Manoj Gupta,LinkedIn,2,2026-10-14
+210,Sunrise Textiles,Ritu Joshi,LinkedIn,1,2026-07-22
+211,Shree Agro,Ritu Yadav,Referral,2,2026-11-30
+212,Shree Pharma,Sanjay Pillai,Website,6,2026-11-17
+213,Nova Tech,Neha Mehta,Website,2,2026-07-10
+214,Lotus Steels,Nikhil Pillai,Email Campaign,6,2026-07-18
+215,Vertex Tech,Aditya Gupta,Website,4,2026-06-17
+216,Ganga Tech,Meera Reddy,Referral,3,2026-11-13
+217,Lotus Energy,Harsha Yadav,Trade Show,6,2026-08-14
+218,Sai Textiles,Nikhil Mehta,Referral,3,2026-12-01
+219,Orbit Pharma,Ritu Iyer,Cold Call,6,2026-11-13
+220,Eastern Agro,Sanjay Mehta,Trade Show,1,2026-09-12
+221,Deccan Infra,Ritu Pillai,LinkedIn,6,2026-10-30
+222,Prime Agro,Rahul Khan,Trade Show,2,2026-09-11
+223,Lotus Foods,Rahul Mehta,Cold Call,2,2026-04-24
+224,Kaveri Motors,Divya Khan,Website,1,2026-08-28
+225,Indus Motors,Manoj Patel,Referral,3,2026-04-24
+226,Sai Minerals,Aditya Joshi,Website,2,2026-07-27
+227,Sunrise Motors,Pooja Joshi,Cold Call,5,2026-04-23
+228,Nova Steels,Sanjay Yadav,Website,5,2026-04-14
+229,Ganga Textiles,Rahul Mehta,LinkedIn,2,2026-07-03
+230,Ganga Minerals,Swathi Gupta,LinkedIn,2,2026-10-14
+231,Indus Minerals,Pooja Pillai,Referral,4,2026-05-05
+232,Deccan Agro,Sanjay Joshi,Email Campaign,1,2026-10-17
+233,Deccan Tech,Kavya Joshi,LinkedIn,4,2026-05-30
+234,Shree Agro,Ritu Patel,Cold Call,5,2026-05-10
+235,Kaveri Agro,Lakshmi Mehta,Referral,1,2026-06-15
+236,Lotus Foods,Harsha Pillai,LinkedIn,1,2026-06-08
+237,Apex Minerals,Imran Reddy,Trade Show,2,2026-12-02
+238,Shree Logistics,Harsha Mehta,LinkedIn,3,2026-05-20
+239,Indus Retail,Divya Iyer,Cold Call,6,2026-08-02
+240,Indus Pharma,Arjun Iyer,LinkedIn,3,2026-05-12
+241,Vertex Textiles,Neha Bose,Referral,4,2026-11-10
+242,Eastern Foods,Harsha Iyer,Cold Call,6,2026-04-23
+243,Eastern Pharma,Imran Reddy,Trade Show,3,2026-09-23
+244,Ganga Energy,Arjun Bose,Trade Show,3,2026-05-07
+245,Nova Tech,Meera Joshi,Email Campaign,5,2026-07-08
+246,Prime Tech,Pooja Iyer,Cold Call,5,2026-05-15
+247,Lotus Infra,Rahul Iyer,Website,1,2026-10-08
+248,Orbit Steels,Manoj Joshi,Website,6,2026-09-12
+249,Blue Ridge Retail,Swathi Yadav,Referral,6,2026-05-10
+250,Eastern Foods,Imran Pillai,Referral,6,2026-05-29
+251,Orbit Agro,Lakshmi Yadav,Trade Show,2,2026-11-23
+252,Nova Agro,Aditya Khan,LinkedIn,3,2026-09-29
+253,Blue Ridge Textiles,Imran Iyer,LinkedIn,4,2026-05-19
+254,Deccan Tech,Pooja Joshi,LinkedIn,4,2026-05-25
+255,Eastern Minerals,Rahul Reddy,Website,2,2026-09-13
+256,Apex Agro,Sanjay Joshi,Website,6,2026-11-02
+257,Vertex Foods,Swathi Mehta,LinkedIn,1,2026-06-22
+258,Kaveri Motors,Meera Bose,Referral,4,2026-10-08
+259,Sunrise Foods,Manoj Gupta,LinkedIn,3,2026-09-08
+260,Vertex Steels,Arjun Pillai,Email Campaign,5,2026-10-02
+261,Apex Textiles,Imran Pillai,Email Campaign,1,2026-08-21
+262,Indus Agro,Divya Patel,Website,4,2026-04-14
+263,Blue Ridge Pharma,Meera Yadav,Cold Call,6,2026-06-12
+264,Vertex Textiles,Divya Iyer,Website,5,2026-10-21
+265,Kaveri Energy,Divya Yadav,LinkedIn,2,2026-10-19
+266,Ganga Logistics,Meera Yadav,LinkedIn,5,2026-10-03
+267,Kaveri Retail,Divya Reddy,Trade Show,3,2026-09-08
+268,Blue Ridge Textiles,Harsha Patel,LinkedIn,5,2026-09-10
+269,Nova Steels,Neha Iyer,Trade Show,5,2026-08-08
+270,Nova Pharma,Pooja Khan,Cold Call,4,2026-08-17
+271,Indus Agro,Sanjay Yadav,Trade Show,5,2026-10-07
+272,Apex Retail,Ritu Patel,Email Campaign,6,2026-05-06
+273,Vertex Energy,Rahul Reddy,Email Campaign,3,2026-06-25
+274,Prime Pharma,Kavya Pillai,Trade Show,5,2026-11-22
+275,Eastern Logistics,Ritu Pillai,Trade Show,4,2026-07-27
+276,Sai Steels,Sanjay Bose,Trade Show,6,2026-11-27
+277,Lotus Tech,Imran Bose,Website,6,2026-07-20
+278,Lotus Energy,Sanjay Iyer,LinkedIn,2,2026-10-19
+279,Sai Logistics,Rahul Joshi,LinkedIn,2,2026-07-19
+280,Nova Agro,Imran Mehta,Cold Call,5,2026-06-15
+281,Kaveri Motors,Nikhil Yadav,Trade Show,3,2026-11-18
+282,Lotus Steels,Neha Joshi,Trade Show,2,2026-06-02
+283,Indus Steels,Sanjay Yadav,Email Campaign,4,2026-05-30
+284,Kaveri Foods,Ritu Pillai,Email Campaign,3,2026-05-03
+285,Kaveri Steels,Aditya Bose,Email Campaign,5,2026-08-01
+286,Sai Foods,Arjun Pillai,Cold Call,3,2026-11-20
+287,Lotus Textiles,Meera Joshi,Trade Show,5,2026-10-07
+288,Deccan Pharma,Kavya Khan,Email Campaign,5,2026-07-22
+289,Blue Ridge Energy,Meera Reddy,Referral,2,2026-11-12
+290,Kaveri Pharma,Neha Iyer,Referral,6,2026-09-22
+291,Lotus Pharma,Manoj Joshi,Website,1,2026-10-17
+292,Eastern Steels,Lakshmi Joshi,Cold Call,4,2026-10-06
+293,Vertex Foods,Aditya Joshi,Trade Show,4,2026-05-31
+294,Apex Retail,Rahul Iyer,Referral,1,2026-05-04
+295,Sai Energy,Manoj Bose,Referral,4,2026-10-29
+296,Lotus Pharma,Neha Yadav,Referral,1,2026-10-31
+297,Shree Retail,Swathi Yadav,Referral,5,2026-09-10
+298,Kaveri Steels,Harsha Yadav,Referral,3,2026-08-28
+299,Deccan Textiles,Arjun Yadav,Trade Show,5,2026-08-22
+300,Shree Motors,Kavya Yadav,Email Campaign,2,2026-04-21
+301,Lotus Foods,Kavya Khan,Trade Show,4,2026-09-25
+302,Lotus Logistics,Harsha Yadav,LinkedIn,1,2026-11-18
+303,Blue Ridge Foods,Divya Bose,Referral,3,2026-08-12
+304,Sai Tech,Manoj Khan,Cold Call,6,2026-10-02
+305,Blue Ridge Foods,Lakshmi Reddy,LinkedIn,1,2026-04-14
+306,Nova Energy,Aditya Pillai,LinkedIn,1,2026-05-05
+307,Lotus Energy,Sanjay Khan,Cold Call,4,2026-08-02
+308,Indus Logistics,Imran Patel,Website,6,2026-10-05
+309,Nova Agro,Meera Gupta,Trade Show,1,2026-08-30
+310,Orbit Retail,Manoj Iyer,Cold Call,3,2026-09-20
+311,Ganga Agro,Imran Patel,Referral,3,2026-09-26
+312,Vertex Pharma,Imran Iyer,Trade Show,2,2026-07-27
+313,Vertex Infra,Imran Gupta,Cold Call,3,2026-05-28
+314,Lotus Infra,Aditya Yadav,Trade Show,3,2026-10-17
+315,Vertex Pharma,Sanjay Patel,Cold Call,6,2026-06-26
+316,Lotus Textiles,Kavya Joshi,Cold Call,1,2026-11-27
+317,Sunrise Steels,Arjun Gupta,Trade Show,2,2026-08-13
+318,Sunrise Energy,Aditya Mehta,LinkedIn,1,2026-08-06
+319,Sunrise Retail,Aditya Mehta,LinkedIn,4,2026-05-23
+320,Lotus Motors,Ritu Khan,LinkedIn,6,2026-08-21
+321,Vertex Steels,Rahul Reddy,Trade Show,4,2026-10-26
+322,Kaveri Energy,Lakshmi Gupta,Cold Call,6,2026-07-07
+323,Vertex Textiles,Pooja Yadav,Email Campaign,4,2026-09-05
+324,Blue Ridge Retail,Lakshmi Patel,Website,1,2026-05-13
+325,Ganga Retail,Aditya Mehta,Website,1,2026-07-12
+326,Kaveri Agro,Meera Pillai,Email Campaign,1,2026-05-16
+327,Nova Logistics,Nikhil Bose,Website,3,2026-05-07
+328,Sunrise Motors,Pooja Iyer,Email Campaign,4,2026-09-01
+329,Orbit Pharma,Neha Gupta,Website,3,2026-06-01
+330,Deccan Textiles,Lakshmi Reddy,Trade Show,6,2026-08-21
+331,Prime Foods,Neha Reddy,Referral,1,2026-05-01
+332,Apex Infra,Swathi Joshi,LinkedIn,3,2026-08-08
+333,Blue Ridge Retail,Ritu Joshi,Trade Show,4,2026-06-23
+334,Deccan Agro,Swathi Gupta,LinkedIn,2,2026-10-27
+335,Vertex Pharma,Manoj Bose,LinkedIn,3,2026-07-11
+336,Eastern Motors,Meera Pillai,Website,6,2026-09-14
+337,Lotus Energy,Imran Reddy,Trade Show,2,2026-10-01
+338,Sai Logistics,Sanjay Khan,Referral,2,2026-10-17
+339,Eastern Steels,Arjun Bose,Trade Show,3,2026-08-06
+340,Ganga Infra,Neha Pillai,Referral,6,2026-07-27
+341,Sunrise Textiles,Lakshmi Gupta,Website,3,2026-05-01
+342,Eastern Foods,Swathi Patel,Website,2,2026-05-31
+343,Orbit Energy,Ritu Joshi,Referral,5,2026-04-17
+344,Apex Agro,Lakshmi Patel,Cold Call,3,2026-10-14
+345,Ganga Motors,Manoj Reddy,Email Campaign,2,2026-12-01
+346,Sunrise Tech,Aditya Pillai,Cold Call,1,2026-06-08
+347,Sunrise Tech,Imran Bose,Cold Call,3,2026-11-01
+348,Shree Retail,Swathi Gupta,Referral,6,2026-11-08
+349,Deccan Logistics,Imran Yadav,Email Campaign,5,2026-08-12
+350,Lotus Steels,Manoj Reddy,Referral,1,2026-09-18
+351,Vertex Energy,Imran Iyer,LinkedIn,3,2026-08-17
+352,Nova Minerals,Pooja Pillai,LinkedIn,6,2026-06-12
+353,Prime Agro,Lakshmi Joshi,Website,5,2026-07-11
+354,Shree Logistics,Neha Gupta,Cold Call,1,2026-09-01
+355,Sai Energy,Kavya Mehta,Trade Show,2,2026-04-20
+356,Sunrise Textiles,Divya Yadav,Trade Show,5,2026-08-15
+357,Kaveri Steels,Divya Patel,Cold Call,4,2026-09-25
+358,Nova Logistics,Lakshmi Bose,Trade Show,5,2026-11-11
+359,Eastern Tech,Arjun Khan,Cold Call,3,2026-05-01
+360,Lotus Agro,Rahul Bose,Email Campaign,4,2026-08-21
+361,Ganga Retail,Imran Pillai,Email Campaign,6,2026-08-18
+362,Eastern Steels,Nikhil Bose,Trade Show,4,2026-11-16
+363,Ganga Textiles,Lakshmi Pillai,Cold Call,4,2026-09-21
+364,Lotus Textiles,Lakshmi Joshi,Cold Call,2,2026-10-30
+365,Orbit Energy,Lakshmi Joshi,Cold Call,4,2026-09-05
+366,Orbit Textiles,Ritu Joshi,Cold Call,6,2026-05-31
+367,Shree Minerals,Aditya Reddy,Trade Show,2,2026-08-23
+368,Eastern Energy,Manoj Iyer,Referral,3,2026-11-01
+369,Prime Textiles,Arjun Patel,Referral,1,2026-11-29
+370,Ganga Tech,Manoj Joshi,LinkedIn,2,2026-06-26
+371,Indus Textiles,Swathi Khan,Website,1,2026-11-15
+372,Eastern Motors,Pooja Pillai,Cold Call,4,2026-08-27
+373,Nova Pharma,Ritu Khan,Trade Show,1,2026-11-17
+374,Indus Motors,Pooja Patel,Trade Show,5,2026-11-19
+375,Sai Foods,Imran Patel,LinkedIn,5,2026-09-30
+376,Eastern Agro,Swathi Iyer,Referral,4,2026-08-16
+377,Prime Infra,Ritu Patel,LinkedIn,4,2026-11-14
+378,Indus Energy,Neha Pillai,Email Campaign,3,2026-05-19
+379,Lotus Infra,Rahul Reddy,Trade Show,5,2026-06-16
+380,Indus Energy,Manoj Khan,Referral,6,2026-10-10
+381,Sunrise Foods,Swathi Iyer,Website,5,2026-08-18
+382,Sunrise Agro,Meera Iyer,Cold Call,4,2026-08-12
+383,Kaveri Minerals,Meera Patel,Email Campaign,1,2026-06-15
+384,Vertex Energy,Manoj Iyer,Cold Call,1,2026-12-02
+385,Orbit Pharma,Imran Patel,Website,1,2026-05-10
+386,Lotus Tech,Divya Iyer,Website,6,2026-10-27
+387,Indus Motors,Meera Iyer,Email Campaign,6,2026-08-03
+388,Sunrise Pharma,Manoj Joshi,Email Campaign,5,2026-11-16
+389,Nova Pharma,Manoj Yadav,Cold Call,5,2026-08-30
+390,Nova Agro,Lakshmi Iyer,Trade Show,6,2026-08-08
+391,Sunrise Retail,Neha Joshi,LinkedIn,3,2026-08-16
+392,Nova Textiles,Nikhil Patel,Website,3,2026-04-17
+393,Eastern Motors,Harsha Yadav,Trade Show,1,2026-11-02
+394,Apex Retail,Pooja Gupta,Referral,1,2026-11-11
+395,Lotus Tech,Kavya Joshi,Trade Show,6,2026-04-14
+396,Shree Infra,Nikhil Iyer,LinkedIn,3,2026-11-01
+397,Kaveri Tech,Nikhil Yadav,Referral,2,2026-10-29
+398,Lotus Tech,Kavya Joshi,Trade Show,6,2026-06-20
+399,Lotus Textiles,Aditya Gupta,Cold Call,3,2026-10-26
+400,Nova Motors,Sanjay Iyer,Referral,5,2026-06-03

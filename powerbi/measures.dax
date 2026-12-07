@@ -1,0 +1,37 @@
+// DAX measures for the Sales CRM report.
+// In Power BI Desktop: select the lead_journey table > New measure, then paste one measure at a time.
+
+Total Leads =
+DISTINCTCOUNT ( lead_journey[lead_id] )
+
+Won Leads =
+CALCULATE ( DISTINCTCOUNT ( lead_journey[lead_id] ), lead_journey[is_won] = 1 )
+
+// Distinct won leads divided by all distinct leads, the same definition as v_conversion_by_source.
+// DISTINCTCOUNT keeps a lead with many follow-ups from being counted more than once,
+// even when a visual also uses columns from the follow_ups table.
+Conversion Rate =
+DIVIDE ( [Won Leads], [Total Leads] )
+
+Open Leads =
+CALCULATE ( DISTINCTCOUNT ( lead_journey[lead_id] ), lead_journey[is_closed] = 0 )
+
+Overdue Open Leads =
+VAR AsOf = MAX ( report_settings[as_of_date] )
+RETURN
+    CALCULATE (
+        DISTINCTCOUNT ( lead_journey[lead_id] ),
+        lead_journey[is_closed] = 0,
+        NOT ISBLANK ( lead_journey[next_contact_date] ),
+        lead_journey[next_contact_date] < AsOf
+    )
+
+Follow-ups Logged =
+COUNTROWS ( follow_ups )
+
+Avg Days to Win =
+CALCULATE ( AVERAGE ( lead_journey[days_to_close] ), lead_journey[is_won] = 1 )
+
+// For the funnel visual: how many distinct leads ever reached a stage.
+Leads Reached Stage =
+DISTINCTCOUNT ( lead_stage_history[lead_id] )

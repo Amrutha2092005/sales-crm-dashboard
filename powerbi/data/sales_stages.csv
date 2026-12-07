@@ -1,0 +1,8 @@
+stage_id,stage_name,stage_order,is_closed,is_won
+1,New,1,0,0
+2,Contacted,2,0,0
+3,Qualified,3,0,0
+4,Proposal,4,0,0
+5,Negotiation,5,0,0
+6,Won,6,1,1
+7,Lost,7,1,0
